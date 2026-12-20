@@ -19,13 +19,19 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.drawable.Drawable
-import com.android.internal.util.android.OmniJawsClient
+import com.android.axion.quicklook.client.R as QuickLookR
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockWeatherData
 
 object WeatherUtils {
 
-    fun getWeatherIcon(context: Context, conditionCode: Int): Drawable? {
-        return OmniJawsClient.get().getWeatherConditionImage(context, conditionCode)
+    fun getWeatherIcon(context: Context, @Suppress("UNUSED_PARAMETER") conditionCode: Int): Drawable? {
+        // QuickLook provides condition-specific icon bytes in ClockWeatherData. Yugen does not
+        // include OmniJaws, so use the bundled generic weather icon as a fallback.
+        return try {
+            context.getDrawable(QuickLookR.drawable.ic_weather_default)
+        } catch (_: Exception) {
+            null
+        }
     }
 
     fun resolveWeatherBitmap(
