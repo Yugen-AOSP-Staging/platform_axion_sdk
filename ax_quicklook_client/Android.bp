@@ -1,0 +1,21 @@
+package {
+    default_visibility: ["//visibility:public"],
+}
+
+android_library {
+    name: "axquicklook-client",
+    manifest: "client/AndroidManifest.xml",
+    srcs: [
+        "aidl/**/*.aidl",
+        "client/**/*.kt",
+    ],
+    resource_dirs: ["client/res"],
+    aidl: {
+        local_include_dirs: ["aidl"],
+    },
+    static_libs: [
+        "kotlin-stdlib",
+    ],
+    sdk_version: "system_current",
+    visibility: ["//visibility:public"],
+}

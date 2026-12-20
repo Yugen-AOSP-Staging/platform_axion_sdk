@@ -184,7 +184,7 @@ class ComposeHomepageController(private val activity: SettingsHomepageActivity) 
     private fun launchWallpaperAndStyles() {
         try {
             val intent = Intent()
-                .setClassName("com.android.axion.themepicker", "com.android.axion.themepicker.ui.MainActivity")
+                .setClassName("com.android.yugen.themepicker", "com.android.yugen.themepicker.ui.MainActivity")
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 .putExtra("is_launch_extra", true)
             activity.startActivity(intent)

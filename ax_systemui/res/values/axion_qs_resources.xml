@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2025-2026 AxionOS
+  SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- QS / Shade -->
+    <dimen name="ax_qs_notification_top_padding">0dp</dimen>
+    <dimen name="ax_qs_offset_reduction">10dp</dimen>
+    <dimen name="ax_qs_top_padding">24dp</dimen>
+
+    <!-- Whether to use display cutout as top padding of the QS panel -->
+    <bool name="config_shouldUseDisplayCutOutPadding" translatable="false">true</bool>
+
+    <!-- Waveform engine -->
+    <string name="config_qs_waveform_path" translatable="false"></string>
+    <integer-array name="config_qs_waveform_lut" />
+    <dimen name="config_qs_waveform_height">16dp</dimen>
+    <dimen name="config_qs_waveform_length">80dp</dimen>
+    <integer name="config_qs_waveform_layers">1</integer>
+    <integer name="config_qs_waveform_fill_alpha">0</integer>
+</resources>

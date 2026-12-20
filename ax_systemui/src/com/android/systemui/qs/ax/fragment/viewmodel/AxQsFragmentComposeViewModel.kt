@@ -80,10 +80,10 @@ import com.android.systemui.statusbar.SysuiStatusBarStateController
 import com.android.systemui.statusbar.disableflags.data.repository.DisableFlagsRepository
 import com.android.systemui.statusbar.disableflags.domain.interactor.DisableFlagsInteractor
 import com.android.systemui.util.LargeScreenUtils
-import com.android.systemui.util.asIndenting
+import com.android.systemui.dump.util.asIndenting
 import com.android.systemui.util.kotlin.emitOnStart
-import com.android.systemui.util.printSection
-import com.android.systemui.util.println
+import com.android.systemui.dump.util.printSection
+import com.android.systemui.dump.util.println
 import com.android.systemui.utils.coroutines.flow.conflatedCallbackFlow
 import com.android.systemui.volume.panel.component.volume.slider.ui.viewmodel.AudioStreamSliderViewModel
 import dagger.assisted.Assisted

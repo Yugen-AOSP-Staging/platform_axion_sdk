@@ -81,7 +81,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.android.compose.gesture.gesturesDisabled
 import com.android.compose.modifiers.sliderPercentage
 import com.android.compose.ui.graphics.drawInOverlay
-import com.android.systemui.brightness.shared.model.GammaBrightness
+import com.android.systemui.brightness.domain.model.GammaBrightness
 import com.android.systemui.brightness.ui.viewmodel.BrightnessSliderViewModel
 import com.android.systemui.brightness.ui.viewmodel.Drag
 import com.android.systemui.common.ui.compose.Icon as SystemUiIcon
@@ -98,7 +98,7 @@ import com.android.systemui.qs.ax.ui.grid.AxQsCellConfig
 import com.android.systemui.qs.ax.ui.grid.LocalAxQsCellConfig
 import com.android.systemui.qs.ax.ui.panels.axQsEntrance
 import com.android.systemui.res.R
-import com.android.systemui.utils.PolicyRestriction
+import com.android.systemui.util.policy.PolicyRestriction
 import com.android.systemui.volume.haptics.ui.VolumeHapticsConfigsProvider
 import com.android.systemui.volume.panel.component.volume.slider.ui.viewmodel.AudioStreamSliderViewModel
 import com.android.systemui.volume.panel.component.volume.slider.ui.viewmodel.SliderState

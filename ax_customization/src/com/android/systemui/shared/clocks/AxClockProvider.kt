@@ -23,6 +23,7 @@ import android.util.Log
 import android.view.LayoutInflater
 import com.android.axion.customization.R
 import com.android.systemui.plugins.keyguard.ui.clocks.*
+import java.util.concurrent.Executor
 
 const val useAxClocks = true
 
@@ -32,6 +33,12 @@ class AxClockProvider(
     private val isClockReactiveVariantsEnabled: Boolean = false,
     private val vibrator: Vibrator?,
 ) : ClockProvider {
+
+    constructor(
+        layoutInflater: LayoutInflater,
+        resources: Resources,
+        vibrator: Vibrator?,
+    ) : this(layoutInflater, resources, false, vibrator)
 
     private val tag = "AxClockProvider"
     private var messageBuffers: ClockMessageBuffers? = null
@@ -65,7 +72,11 @@ class AxClockProvider(
         )
     }
 
-    override fun createClock(ctx: Context, settings: ClockSettings): AxClockController {
+    override fun createClock(
+        ctx: Context,
+        settings: ClockSettings,
+        assets: ClockAssets?,
+    ): ClockController {
         return AxClockController(
             ctx,
             resolveClockType(settings.clockId),
@@ -81,7 +92,11 @@ class AxClockProvider(
         }
     }
 
-    override fun initialize(buffers: ClockMessageBuffers?) {
+    override fun initialize(
+        bgExecutor: Executor,
+        buffers: ClockMessageBuffers?,
+        eventListener: ClockProviderEventListener,
+    ) {
         messageBuffers = buffers
     }
 

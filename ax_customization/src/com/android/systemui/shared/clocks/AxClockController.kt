@@ -86,7 +86,7 @@ class AxClockController @JvmOverloads constructor(
 
         val clockName = context.getString(clockType.clockId)
 
-        config = ClockConfig(clockName, "", "", false, false)
+        config = ClockConfig(clockName, clockName, "", false, false)
 
         Log.d(TAG, "init")
     }

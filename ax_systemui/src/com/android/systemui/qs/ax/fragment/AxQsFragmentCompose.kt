@@ -187,10 +187,10 @@ import com.android.systemui.statusbar.phone.ui.TintedIconManager
 import com.android.systemui.statusbar.policy.ConfigurationController
 import com.android.systemui.statusbar.policy.ConfigurationController.ConfigurationListener
 import com.android.systemui.util.LifecycleFragment
-import com.android.systemui.util.asIndenting
+import com.android.systemui.dump.util.asIndenting
 import com.android.systemui.util.kotlin.pairwise
-import com.android.systemui.util.printSection
-import com.android.systemui.util.println
+import com.android.systemui.dump.util.printSection
+import com.android.systemui.dump.util.println
 import com.android.systemui.volume.domain.interactor.VolumePanelNavigationInteractor
 import com.android.systemui.volume.panel.component.volume.ui.composable.VolumeSlider
 import com.android.systemui.volume.ui.navigation.VolumeNavigator

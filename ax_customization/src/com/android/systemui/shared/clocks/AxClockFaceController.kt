@@ -16,10 +16,10 @@ package com.android.systemui.shared.clocks
 
 import android.content.Context
 import android.graphics.Point
-import android.graphics.Rect
 import android.view.View
-import com.android.systemui.customization.clocks.DefaultClockFaceLayout
+import com.android.systemui.customization.clocks.view.DefaultClockFaceLayout
 import com.android.systemui.log.core.MessageBuffer
+import com.android.systemui.plugins.keyguard.VRect
 import com.android.systemui.plugins.keyguard.ui.clocks.*
 import com.android.systemui.shared.clocks.view.AxClockView
 
@@ -47,7 +47,7 @@ class AxClockFaceController(
             override fun onThemeChanged(theme: ThemeConfig) {
             }
 
-            override fun onTargetRegionChanged(targetRegion: Rect?) {
+            override fun onTargetRegionChanged(targetRegion: VRect) {
             }
 
             override fun onFontSettingChanged(fontSizePx: Float) {
